@@ -1,0 +1,126 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AndroidApp1</name>
+    </assembly>
+    <members>
+        <member name="T:AndroidApp1.BluetoothHelper">
+            <summary>
+            Bluetooth SPP helper for POV LED display communication
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.BluetoothHelper.IsBluetoothAvailable">
+            <summary>
+            Check if Bluetooth is available
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.BluetoothHelper.IsBluetoothEnabled">
+            <summary>
+            Check if Bluetooth is enabled
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.BluetoothHelper.GetPairedDevices">
+            <summary>
+            Get list of paired Bluetooth devices
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.BluetoothHelper.ConnectAsync(Android.Bluetooth.BluetoothDevice)">
+            <summary>
+            Connect to a Bluetooth device
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.BluetoothHelper.Disconnect">
+            <summary>
+            Disconnect from the Bluetooth device
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.BluetoothHelper.SendDataAsync(System.Byte[])">
+            <summary>
+            Send data to the connected device
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.BluetoothHelper.SendDataWithDelayAsync(System.Byte[],System.Int32)">
+            <summary>
+            Send data with delay
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.BluetoothHelper.ReadDataAsync(System.Int32)">
+            <summary>
+            Read available data
+            </summary>
+        </member>
+        <member name="T:AndroidApp1.ImageProcessor">
+            <summary>
+            Image processor for POV LED display
+            Converts images to cylinder format (72 columns x 20 rows)
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.ImageProcessor.ConvertToCylinderData(Android.Graphics.Bitmap,System.Single)">
+            <summary>
+            Convert bitmap to cylinder data format
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.ImageProcessor.CreateCylinderPreview(System.Byte[],System.Int32)">
+            <summary>
+            Create preview bitmap showing cylinder unwrapped view
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.ImageProcessor.GenerateTestPattern">
+            <summary>
+            Generate test pattern - color stripes
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.ImageProcessor.GenerateRainbow">
+            <summary>
+            Generate rainbow gradient
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.ImageProcessor.GenerateNumbers">
+            <summary>
+            Generate numbers 0-9 evenly distributed around 360 degrees
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.ImageProcessor.ApplyBrightness(System.Byte[],System.Single)">
+            <summary>
+            Apply brightness to existing cylinder data
+            </summary>
+        </member>
+        <member name="T:AndroidApp1.POVProtocol">
+            <summary>
+            POV LED Display Protocol Handler
+            Matches the Python implementation protocol
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.POVProtocol.SendStopCommandAsync">
+            <summary>
+            Send stop command
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.POVProtocol.SendPlayCommandAsync">
+            <summary>
+            Send play command
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.POVProtocol.SendFrameCountAsync(System.Int32)">
+            <summary>
+            Send frame count
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.POVProtocol.SendFrameDataAsync(System.Int32,System.Byte[],System.Action{System.Int32},System.Threading.CancellationToken)">
+            <summary>
+            Send frame data with progress callback
+            </summary>
+        </member>
+        <member name="M:AndroidApp1.POVProtocol.SendCompleteFrameAsync(System.Byte[],System.Action{System.Int32},System.Threading.CancellationToken)">
+            <summary>
+            Send complete frame (stop, set count, send data, play)
+            </summary>
+        </member>
+        <member name="T:AndroidApp1.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+    </members>
+</doc>

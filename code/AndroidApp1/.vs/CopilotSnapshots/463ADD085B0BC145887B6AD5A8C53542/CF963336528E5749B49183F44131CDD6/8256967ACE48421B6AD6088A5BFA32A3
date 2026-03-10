@@ -1,0 +1,41 @@
+﻿<resources>
+    <string name="app_name">POV LED 控制器</string>
+    <string name="app_text">圆柱面POV旋转显示屏控制</string>
+    
+    <!-- Bluetooth -->
+    <string name="bluetooth_connect">连接</string>
+    <string name="bluetooth_disconnect">断开</string>
+    <string name="bluetooth_scan">扫描设备</string>
+    <string name="bluetooth_status_disconnected">未连接</string>
+    <string name="bluetooth_status_connected">已连接</string>
+    <string name="bluetooth_status_connecting">连接中...</string>
+    
+    <!-- Image Controls -->
+    <string name="select_image">选择图片</string>
+    <string name="select_gif">选择GIF</string>
+    <string name="generate_test">测试图案</string>
+    <string name="generate_rainbow">彩虹渐变</string>
+    <string name="generate_text">生成文字</string>
+    <string name="generate_numbers">数字0-9</string>
+    
+    <!-- Display Controls -->
+    <string name="brightness">亮度</string>
+    <string name="send_image">发送图片</string>
+    <string name="play">播放</string>
+    <string name="stop">停止</string>
+    <string name="loop_gif">循环GIF</string>
+    <string name="frame">帧</string>
+    <string name="speed">速度(ms)</string>
+    
+    <!-- Progress -->
+    <string name="sending">发送中...</string>
+    <string name="sending_progress">发送进度: %d%%</string>
+    
+    <!-- Messages -->
+    <string name="no_bluetooth">设备不支持蓝牙</string>
+    <string name="bluetooth_not_enabled">请启用蓝牙</string>
+    <string name="no_image_selected">请先选择图片</string>
+    <string name="not_connected">请先连接蓝牙设备</string>
+    <string name="send_success">发送成功</string>
+    <string name="send_failed">发送失败: %s</string>
+</resources>

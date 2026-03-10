@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\imageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:imageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\povprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:povprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\bluetoothhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:bluetoothhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\resources\\layout\\activity_main.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:resources\\layout\\activity_main.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\resources\\values\\colors.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:resources\\values\\colors.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\androidmanifest.xml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:androidmanifest.xml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\resources\\values\\styles.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:resources\\values\\styles.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\resources\\values\\strings.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:resources\\values\\strings.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|c:\\users\\10642\\desktop\\try\\try\\androidapp1\\androidapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E8D42CF7-366B-4954-99AC-F2BA201C46E3}|AndroidApp1.csproj|solutionrelative:androidapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AndroidApp1.csproj",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\AndroidApp1.csproj",
+              "RelativeDocumentMoniker": "AndroidApp1.csproj",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\AndroidApp1.csproj",
+              "RelativeToolTip": "AndroidApp1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T03:13:40.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "styles.xml",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\Resources\\values\\styles.xml",
+              "RelativeDocumentMoniker": "Resources\\values\\styles.xml",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\Resources\\values\\styles.xml",
+              "RelativeToolTip": "Resources\\values\\styles.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-07T03:13:29.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\ImageProcessor.cs",
+              "RelativeDocumentMoniker": "ImageProcessor.cs",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\ImageProcessor.cs",
+              "RelativeToolTip": "ImageProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:12:03.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "POVProtocol.cs",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\POVProtocol.cs",
+              "RelativeDocumentMoniker": "POVProtocol.cs",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\POVProtocol.cs",
+              "RelativeToolTip": "POVProtocol.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwCAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:11:33.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BluetoothHelper.cs",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\BluetoothHelper.cs",
+              "RelativeDocumentMoniker": "BluetoothHelper.cs",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\BluetoothHelper.cs",
+              "RelativeToolTip": "BluetoothHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:11:12.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "activity_main.xml",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\Resources\\layout\\activity_main.xml",
+              "RelativeDocumentMoniker": "Resources\\layout\\activity_main.xml",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\Resources\\layout\\activity_main.xml",
+              "RelativeToolTip": "Resources\\layout\\activity_main.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-07T03:10:32.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "colors.xml",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\Resources\\values\\colors.xml",
+              "RelativeDocumentMoniker": "Resources\\values\\colors.xml",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\Resources\\values\\colors.xml",
+              "RelativeToolTip": "Resources\\values\\colors.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-07T03:09:46.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "strings.xml",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\Resources\\values\\strings.xml",
+              "RelativeDocumentMoniker": "Resources\\values\\strings.xml",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\Resources\\values\\strings.xml",
+              "RelativeToolTip": "Resources\\values\\strings.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-07T03:09:37.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\AndroidManifest.xml",
+              "RelativeToolTip": "AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-07T03:09:20.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\MainActivity.cs",
+              "RelativeDocumentMoniker": "MainActivity.cs",
+              "ToolTip": "C:\\Users\\10642\\Desktop\\try\\try\\AndroidApp1\\MainActivity.cs",
+              "RelativeToolTip": "MainActivity.cs",
+              "ViewState": "AgIAANUBAAAAAAAAAAASwO0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:55:23.732Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
